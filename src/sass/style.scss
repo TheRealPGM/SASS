@@ -1,0 +1,12 @@
+$base-color: #c6538c;
+
+h1 {
+    color: $base-color;
+    font-size: 12px;
+}
+
+.title {
+    &__big {
+        font-size: 48px;
+    }
+}
